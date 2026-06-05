@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Herramientas Digitales de Google</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f4f7fb;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(135deg,#4285F4,#34A853);
+      color:white;
+      padding:40px 20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:3rem;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:1.2rem;
+    }
+
+    nav{
+      background:#222;
+      padding:15px;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    nav ul{
+      display:flex;
+      justify-content:center;
+      list-style:none;
+      flex-wrap:wrap;
+    }
+
+    nav ul li{
+      margin:10px;
+    }
+
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#34A853;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      padding:40px 0;
+    }
+
+    .section{
+      background:white;
+      margin-bottom:40px;
+      border-radius:15px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.4s;
+    }
+
+    .section:hover{
+      transform:translateY(-5px);
+    }
+
+    .section img{
+      width:100%;
+      height:300px;
+      object-fit:cover;
+    }
+
+    .content{
+      padding:25px;
+    }
+
+    .content h2{
+      color:#4285F4;
+      margin-bottom:15px;
+    }
+
+    .content ul{
+      margin-left:20px;
+      margin-top:10px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      padding:12px 20px;
+      background:#4285F4;
+      color:white;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#34A853;
+    }
+
+    .extra-info{
+      display:none;
+      margin-top:15px;
+      background:#eef4ff;
+      padding:15px;
+      border-radius:10px;
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:30px;
+      margin-top:30px;
+    }
+
+    @media(max-width:768px){
+      header h1{
+        font-size:2rem;
+      }
+
+      nav ul{
+        flex-direction:column;
+        align-items:center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Herramientas Digitales de Google</h1>
+    <p>Conoce las aplicaciones más importantes para trabajar y estudiar en línea</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#docs">Google Docs</a></li>
+      <li><a href="#sheets">Google Sheets</a></li>
+      <li><a href="#slides">Google Slides</a></li>
+      <li><a href="#carpeta">Carpeta Link</a></li>
+      <li><a href="#encuestas">Encuestas</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+
+    <!-- GOOGLE DOCS -->
+    <section class="section" id="docs">
+      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop" alt="Google Docs">
+
+      <div class="content">
+        <h2>Google Docs</h2>
+
+        <p>
+          Google Docs es una herramienta en línea que permite crear y editar documentos
+          de texto desde cualquier dispositivo con internet.
+        </p>
+
+        <ul>
+          <li>Edición en tiempo real</li>
+          <li>Guardado automático</li>
+          <li>Trabajo colaborativo</li>
+          <li>Compatible con Microsoft Word</li>
+        </ul>
+
+        <button class="btn" onclick="mostrarInfo('info1')">
+          Ver más información
+        </button>
+
+        <div class="extra-info" id="info1">
+          Google Docs facilita el trabajo escolar y profesional,
+          permitiendo compartir documentos mediante enlaces y editar archivos en equipo.
+        </div>
+      </div>
+    </section>
+
+    <!-- GOOGLE SHEETS -->
+    <section class="section" id="sheets">
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop" alt="Google Sheets">
+
+      <div class="content">
+        <h2>Google Sheets</h2>
+
+        <p>
+          Google Sheets sirve para organizar información mediante tablas,
+          fórmulas y gráficas.
+        </p>
+
+        <ul>
+          <li>Realiza cálculos automáticos</li>
+          <li>Genera gráficas</li>
+          <li>Permite compartir hojas de cálculo</li>
+          <li>Compatible con Excel</li>
+        </ul>
+
+        <button class="btn" onclick="mostrarInfo('info2')">
+          Ver más información
+        </button>
+
+        <div class="extra-info" id="info2">
+          Esta herramienta es muy útil para controlar gastos,
+          crear listas, organizar datos y realizar estadísticas.
+        </div>
+      </div>
+    </section>
+
+    <!-- GOOGLE SLIDES -->
+    <section class="section" id="slides">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1200&auto=format&fit=crop" alt="Google Slides">
+
+      <div class="content">
+        <h2>Google Slides</h2>
+
+        <p>
+          Google Slides permite crear presentaciones digitales con imágenes,
+          texto, animaciones y videos.
+        </p>
+
+        <ul>
+          <li>Diseños modernos</li>
+          <li>Trabajo colaborativo</li>
+          <li>Compatible con PowerPoint</li>
+          <li>Fácil de compartir</li>
+        </ul>
+
+        <button class="btn" onclick="mostrarInfo('info3')">
+          Ver más información
+        </button>
+
+        <div class="extra-info" id="info3">
+          Google Slides es ideal para exposiciones escolares,
+          proyectos y presentaciones profesionales.
+        </div>
+      </div>
+    </section>
+
+    <!-- CARPETA LINK -->
+    <section class="section" id="carpeta">
+      <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1200&auto=format&fit=crop" alt="Carpeta Link">
+
+      <div class="content">
+        <h2>Carpeta Link</h2>
+
+        <p>
+          Una carpeta compartida permite almacenar y compartir archivos
+          mediante un enlace de acceso.
+        </p>
+
+        <ul>
+          <li>Organización de documentos</li>
+          <li>Acceso desde cualquier lugar</li>
+          <li>Compartir archivos fácilmente</li>
+          <li>Trabajo en equipo</li>
+        </ul>
+
+        <button class="btn" onclick="mostrarInfo('info4')">
+          Ver más información
+        </button>
+
+        <div class="extra-info" id="info4">
+          Las carpetas en la nube ayudan a mantener toda la información
+          segura y accesible desde cualquier dispositivo.
+        </div>
+      </div>
+    </section>
+
+    <!-- ENCUESTAS -->
+    <section class="section" id="encuestas">
+      <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=1200&auto=format&fit=crop" alt="Encuestas">
+
+      <div class="content">
+        <h2>Diseño de Encuestas y Recolección de Datos</h2>
+
+        <p>
+          Las encuestas permiten obtener información mediante preguntas
+          para analizar opiniones y resultados.
+        </p>
+
+        <ul>
+          <li>Preguntas de opción múltiple</li>
+          <li>Formularios digitales</li>
+          <li>Análisis de resultados</li>
+          <li>Creación de gráficas</li>
+        </ul>
+
+        <button class="btn" onclick="mostrarInfo('info5')">
+          Ver más información
+        </button>
+
+        <div class="extra-info" id="info5">
+          La recolección de datos es importante para tomar decisiones
+          y conocer información relevante en investigaciones y proyectos.
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>
+      Página creada sobre herramientas digitales de Google | HTML, CSS y JavaScript
+    </p>
+  </footer>
+
+  <script>
+    function mostrarInfo(id) {
+
+      let info = document.getElementById(id);
+
+      if(info.style.display === "block"){
+        info.style.display = "none";
+      } else {
+        info.style.display = "block";
+      }
+    }
+  </script>
+
+</body>
+</html>
